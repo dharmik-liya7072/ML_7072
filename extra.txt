@@ -1,0 +1,16 @@
+import pandas as pd
+data = pd.read_CSV("name of csv file")
+data
+
+// print data
+X=data.iloc[:,:-1]
+y=data.iloc[:,-1]
+y
+=================================================================================
+X['Age']=X['Age'].map({'youth':1,'middle':2,'low':3})
+
+==================================================================================
+from sklearn.naive_bayes import GaussiaNB
+bn=gaussianNB()
+nb.fit(X,y)
+print(nb.predict([3,3,1,1,]))
