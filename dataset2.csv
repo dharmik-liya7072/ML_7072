@@ -1,0 +1,6 @@
+id,first_name,last_name,email,phone,city,country
+1,Aarav,Sharma,aarav.sharma@example.com,+91-98765-43210,Mumbai,India
+2,Priya,Patel,priya.patel@example.com,+91-91234-56789,Rajkot,India
+3,John,Doe,john.doe@example.com,+1-555-0199,New York,USA
+4,Emma,Wilson,emma.wilson@example.com,+44-20-7946-0921,London,UK
+5,Liam,Chen,liam.chen@example.com,+1-555-0142,Toronto,Canada
